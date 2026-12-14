@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>COTAL · Transporte de carga forestal y graneles · San Pedro de la Paz</title>
+  <meta name="description" content="Cía. de Transportes Alcones: más de 30 años en el transporte de carga forestal y graneles. Cotice su transporte y vea camiones y remolques en venta.">
+  <meta name="theme-color" content="#040c0d">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="COTAL · Transporte de carga forestal y graneles · San Pedro de la Paz">
+  <meta property="og:description" content="Cía. de Transportes Alcones: más de 30 años en el transporte de carga forestal y graneles. Cotice su transporte y vea camiones y remolques en venta.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:url" content="https://dylazsn-web.github.io/cotal-demo/">
+  <meta property="og:image" content="https://dylazsn-web.github.io/cotal-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- primera pintura: las clases de estado entran antes de cualquier archivo. "abrindo" retiene el scroll y oculta la
+       palabra de texto mientras el mar (WebGL) forma las letras con la espuma; si el JS no carga en 6 s, la clase se quita
+       sola y la página aparece con la palabra en texto. -->
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js', 'abrindo');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) r.classList.add('toque');
+      // el grano de las letras: filtro SVG en los motores que lo dibujan bien; en WebKit (Safari y todo navegador del
+      // iPhone y del iPad), una máscara de ruido, que es barata y no difumina
+      var ua = navigator.userAgent;
+      var ios = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var webkit = ios || (/AppleWebKit/.test(ua) && !/Chrome|Chromium|Edg|OPR|Android/.test(ua));
+      // COTAL: sin grano en las letras
+      try { history.scrollRestoration = 'manual'; } catch (e) {}
+      setTimeout(function () { if (!window.__vivo) r.classList.remove('abrindo'); }, 6000);
+    })();
+  </script>
+  <style>html{color:#eef1ec;background:#040c0d}body{margin:0}.abrindo body{overflow:hidden}</style>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/instrument-sans-latin-standard-normal-BVScPF0l.woff2">
+  <link rel="preload" as="image" href="./img/mar.webp" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-CJtEKG8L.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CQQ5iht_.css">
+</head>
+<body>
+  <a class="pular" href="#contato">Saltar a la cotización</a>
+  <!-- el mar queda fijo detrás de toda la página: el hero y la agencia pasan por encima de él -->
+  <div class="mar" aria-hidden="true">
+    <img class="mar__foto" src="./img/mar.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async" draggable="false">
+    <canvas class="mar__gl"></canvas>
+  </div>
+  <!-- el botón de cotización queda fijo en la esquina superior, por encima de todo, con una sombra leve para leerse sobre
+     foto clara u oscura (en el celular, una caja clara abajo); desaparece cuando llega el pie de página -->
+<a class="cta-fixo grao-p" href="#contato"><span class="corte"><span>Cotizar un transporte</span></span></a>
+
+  <main>
+    <section class="hero" id="inicio" data-cena aria-labelledby="hero-titulo">
+  <header class="hero__topo grao-p">
+    <a class="hero__simbolo" href="#inicio" aria-label="COTAL, inicio"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" fill="currentColor"><path d="M8 0H56V25H0V8Z"/><path fill-rule="evenodd" d="M0 30H56V56H0Z M28 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z M40 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/></svg>
+</a>
+    <p class="hero__rotulo"><span class="corte"><span>COTAL</span></span><span class="corte"><span>Transporte de carga</span></span></p>
+    <div class="hero__chamada">
+      <p><span class="corte"><span>Transporte de carga</span></span><span class="corte"><span>forestal y graneles.</span></span></p>
+      <p><span class="corte"><span>Más de 30 años dedicados</span></span><span class="corte"><span>al transporte de carga.</span></span></p>
+      <p class="hero__equipos"><span class="corte"><span><a href="#equipos">Ver equipos en venta <span aria-hidden="true">→</span></a></span></span></p>
+    </div>
+  </header>
+  <h1 class="hero__palavra grao-g" id="hero-titulo"><span class="hero__palavra-txt" aria-hidden="true"><span class="l">C</span><span class="l">O</span><span class="l">T</span><span class="l">A</span><span class="l">L</span><i class="base"></i></span><span class="sr">COTAL · Transporte de carga forestal y graneles</span></h1>
+  <p class="hero__role grao-p" aria-hidden="true"><span class="corte"><span>San Pedro de la Paz · Biobío</span></span></p>
+  <p class="hero__num grao-p" aria-hidden="true"><span class="corte"><span>/01</span></span></p>
+</section>
+
+    <section class="agencia" id="agencia" aria-labelledby="agencia-titulo" data-cena>
+  <div class="agencia__sobre">
+    <div class="cabeca grao-p">
+      <p class="cabeca__num" aria-hidden="true"><span class="corte"><span>/02</span></span></p>
+      <h2 class="cabeca__rotulo" id="agencia-titulo"><span class="corte"><span>La empresa</span></span></h2>
+      <p class="cabeca__lema"><span class="corte"><span>Seguridad, eficiencia,</span></span><span class="corte"><span>compromiso.</span></span></p>
+    </div>
+    <p class="agencia__texto grao-m" data-linhas>Nos especializamos en el transporte de carga forestal y graneles, con eficiencia, confiabilidad e integridad. Además, vendemos camiones, remolques y semirremolques.</p>
+  </div>
+</section>
+
+    <!-- la pantalla de las rutas: el puente de mando al atardecer, con la película de la operación en la pantalla de la
+     tableta de la foto. El WebGL dibuja la foto y la pantalla juntas; el .tela__tela queda encima de la pantalla de la foto
+     (matrix3d) para el clic y, sin WebGL, muestra la foto de la proa y la lista ahí dentro. -->
+<section class="tela" aria-label="Rutas activas" data-cena>
+  <div class="tela__palco">
+    <div class="tela__cena">
+      <img class="tela__foto" src="./img/cockpit/cabina.webp" srcset="./img/cockpit/cabina-1600.webp 1600w, ./img/cockpit/cabina.webp 1664w" sizes="(max-width: 899px) 320vw, 150vw" alt="La cabina de un camión forestal al anochecer, con una tableta sobre el tablero y, por el parabrisas, una cancha de acopio con trozos de pino y un camión cargado" width="1664" height="936" loading="lazy" decoding="async" draggable="false">
+      <canvas class="tela__gl" aria-hidden="true"></canvas>
+    </div>
+    <p class="tela__rotulo grao-p"><span class="corte"><span>Seguimiento en línea</span></span><span class="corte"><span>TRAC · web y app Android</span></span></p>
+    <div class="tela__tela">
+      <img class="tela__proa" src="./img/tela/proa.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" draggable="false">
+      <div class="tela__lista grao-p"><ul aria-label="Destinos atendidos"><li>Carga forestal</li><li>Graneles</li><li>Otras cargas</li><li>Seguimiento TRAC</li><li>Venta de camiones</li><li>Remolques</li><li>Semirremolques</li><li aria-hidden="true">Carga forestal</li><li aria-hidden="true">Graneles</li><li aria-hidden="true">Otras cargas</li><li aria-hidden="true">Seguimiento TRAC</li><li aria-hidden="true">Venta de camiones</li><li aria-hidden="true">Remolques</li><li aria-hidden="true">Semirremolques</li></ul></div>
+    </div>
+    <button class="tela__botao grao-p" type="button" aria-haspopup="dialog"><span class="sr">Ver la operación</span><span class="tela__fita" aria-hidden="true"><span>Ver la operación · Ver la operación · </span><span>Ver la operación · Ver la operación · </span></span></button>
+  </div>
+</section>
+
+    <div class="capitulo capitulo--foco"><section class="foco" aria-labelledby="foco-titulo" data-desbota>
+  <div class="cabeca grao-p">
+    <p class="cabeca__num" aria-hidden="true"><span class="corte"><span>/03</span></span></p>
+    <h2 class="cabeca__rotulo" id="foco-titulo"><span class="corte"><span>Alto estándar</span></span></h2>
+  </div>
+  <div class="foco__textos grao-p"><p class="foco__texto" data-linhas>Mantenemos un alto estándar de gestión, con un control exigente de nuestras operaciones, la protección y el cuidado del medio ambiente, y la seguridad y estabilidad laboral de nuestros trabajadores.</p><p class="foco__texto" data-linhas>Seguimiento en línea con TRAC: acceso web y app para Android. Para cotizar, indique el origen, el destino y el material que necesita transportar.</p></div>
+  <h3 class="foco__titulo-num grao-p"><span class="corte"><span>COTAL en datos</span></span></h3>
+  <ul class="foco__numeros grao-p"><li class="foco__numero"><span class="foco__rotulo-num">Años en el transporte de carga</span><span class="foco__valor">30+</span></li><li class="foco__numero"><span class="foco__rotulo-num">Seguimiento en línea</span><span class="foco__valor">TRAC</span></li><li class="foco__numero"><span class="foco__rotulo-num">Equipos en el catálogo de venta</span><span class="foco__valor">12</span></li></ul>
+</section>
+</div>
+    <!-- una operación (el vite.config.js repite este modelo para cada ítem de CASES en el config.js) -->
+<article class="capitulo case" data-case="0" id="operacoes" aria-labelledby="operacoes-titulo" style="--foco:62% 50%">
+  <section class="case__cena" aria-labelledby="case-forestal" data-cena>
+    <h2 class="sr" id="operacoes-titulo">Operaciones</h2>
+    <div class="case__fundo" data-recua><img class="case__foto" src="./img/cases/forestal.webp" alt="Camión forestal Scania de COTAL cargado con trozos de pino, en carretera" width="1672" height="941" loading="eager" decoding="async" draggable="false"></div>
+    <span class="case__veu" aria-hidden="true"></span>
+    <span class="sombra" aria-hidden="true"></span>
+    <h3 class="case__nome grao-g" id="case-forestal" aria-label="Forestal"><span class="case__letra" aria-hidden="true">F</span><span class="case__letra" aria-hidden="true">O</span><span class="case__letra" aria-hidden="true">R</span><span class="case__letra" aria-hidden="true">E</span><span class="case__letra" aria-hidden="true">S</span><span class="case__letra" aria-hidden="true">T</span><span class="case__letra" aria-hidden="true">A</span><span class="case__letra" aria-hidden="true">L</span></h3>
+    <dl class="case__dados grao-p"><div class="case__dado"><dt><span class="corte"><span>Servicio</span></span></dt><dd><span class="corte"><span>Carga forestal</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Equipo</span></span></dt><dd><span class="corte"><span>Camiones con equipo forestal</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Seguimiento</span></span></dt><dd><span class="corte"><span>TRAC, en línea</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Base</span></span></dt><dd><span class="corte"><span>San Pedro de la Paz</span></span></dd></div></dl>
+    <p class="case__link grao-p"><span class="corte"><span><a href="#contato">Cotizar este transporte<span class="sr">: Forestal</span> <span aria-hidden="true">→</span></a></span></span></p>
+    <p class="case__conta grao-p" aria-hidden="true">01 / 03</p>
+  </section>
+</article>
+
+<!-- una operación (el vite.config.js repite este modelo para cada ítem de CASES en el config.js) -->
+<article class="capitulo case" data-case="1"  style="--foco:40% 50%">
+  <section class="case__cena" aria-labelledby="case-graneles" data-cena>
+    
+    <div class="case__fundo" data-recua><img class="case__foto" src="./img/cases/graneles.webp" alt="Semirremolque granelero tipo batea de la flota de COTAL" width="1672" height="941" loading="lazy" decoding="async" draggable="false"></div>
+    <span class="case__veu" aria-hidden="true"></span>
+    <span class="sombra" aria-hidden="true"></span>
+    <h3 class="case__nome grao-g" id="case-graneles" aria-label="Graneles"><span class="case__letra" aria-hidden="true">G</span><span class="case__letra" aria-hidden="true">R</span><span class="case__letra" aria-hidden="true">A</span><span class="case__letra" aria-hidden="true">N</span><span class="case__letra" aria-hidden="true">E</span><span class="case__letra" aria-hidden="true">L</span><span class="case__letra" aria-hidden="true">E</span><span class="case__letra" aria-hidden="true">S</span></h3>
+    <dl class="case__dados grao-p"><div class="case__dado"><dt><span class="corte"><span>Servicio</span></span></dt><dd><span class="corte"><span>Transporte a granel</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Cotización</span></span></dt><dd><span class="corte"><span>Indique material y volumen</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Seguimiento</span></span></dt><dd><span class="corte"><span>TRAC, en línea</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Base</span></span></dt><dd><span class="corte"><span>San Pedro de la Paz</span></span></dd></div></dl>
+    <p class="case__link grao-p"><span class="corte"><span><a href="#contato">Cotizar este transporte<span class="sr">: Graneles</span> <span aria-hidden="true">→</span></a></span></span></p>
+    <p class="case__conta grao-p" aria-hidden="true">02 / 03</p>
+  </section>
+</article>
+
+<!-- una operación (el vite.config.js repite este modelo para cada ítem de CASES en el config.js) -->
+<article class="capitulo case" data-case="2"  style="--foco:50% 50%">
+  <section class="case__cena" aria-labelledby="case-flota" data-cena>
+    
+    <div class="case__fundo" data-recua><img class="case__foto" src="./img/cases/flota.webp" alt="Tractocamiones de COTAL con semirremolques de lona roja en una carretera, vistos desde un dron" width="1672" height="941" loading="lazy" decoding="async" draggable="false"></div>
+    <span class="case__veu" aria-hidden="true"></span>
+    <span class="sombra" aria-hidden="true"></span>
+    <h3 class="case__nome grao-g" id="case-flota" aria-label="Otras cargas"><span class="case__letra" aria-hidden="true">O</span><span class="case__letra" aria-hidden="true">T</span><span class="case__letra" aria-hidden="true">R</span><span class="case__letra" aria-hidden="true">A</span><span class="case__letra" aria-hidden="true">S</span><span class="case__letra" aria-hidden="true">&nbsp;</span><span class="case__letra" aria-hidden="true">C</span><span class="case__letra" aria-hidden="true">A</span><span class="case__letra" aria-hidden="true">R</span><span class="case__letra" aria-hidden="true">G</span><span class="case__letra" aria-hidden="true">A</span><span class="case__letra" aria-hidden="true">S</span></h3>
+    <dl class="case__dados grao-p"><div class="case__dado"><dt><span class="corte"><span>Servicio</span></span></dt><dd><span class="corte"><span>Otras cargas</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Cotización</span></span></dt><dd><span class="corte"><span>Consulte por sus requerimientos</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Seguimiento</span></span></dt><dd><span class="corte"><span>TRAC, en línea</span></span></dd></div><div class="case__dado"><dt><span class="corte"><span>Base</span></span></dt><dd><span class="corte"><span>San Pedro de la Paz</span></span></dd></div></dl>
+    <p class="case__link grao-p"><span class="corte"><span><a href="#contato">Cotizar este transporte<span class="sr">: Otras cargas</span> <span aria-hidden="true">→</span></a></span></span></p>
+    <p class="case__conta grao-p" aria-hidden="true">03 / 03</p>
+  </section>
+</article>
+
+    <div class="capitulo capitulo--servicos"><section class="servicos" id="servicos" aria-labelledby="servicos-titulo" data-cena>
+  <img class="servicos__fundo" src="./img/servicos.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" draggable="false">
+  <!-- en la computadora, después de la entrada de las letras, el WebGL dibuja la foto y las palabras con el efecto del cursor del hero -->
+  <canvas class="servicos__gl" aria-hidden="true"></canvas>
+  <div class="servicos__conteudo" data-recua>
+  <div class="cabeca cabeca--cena grao-p">
+    <p class="cabeca__num" aria-hidden="true"><span class="corte"><span>/04</span></span></p>
+    <h2 class="cabeca__rotulo" id="servicos-titulo"><span class="corte"><span>Servicios</span></span></h2>
+    <p class="cabeca__lema" aria-hidden="true"><span class="corte"><span>COTAL</span></span></p>
+  </div>
+  <ul class="servicos__lista grao-g"><li class="servico" style="--i:0"><span class="servico__palavra" aria-hidden="true"><span class="l">F</span><span class="l">O</span><span class="l">R</span><span class="l">E</span><span class="l">S</span><span class="l">T</span><span class="l">A</span><span class="l">L</span><i class="base"></i></span><span class="sr">Forestal</span></li><li class="servico" style="--i:1"><span class="servico__palavra" aria-hidden="true"><span class="l">G</span><span class="l">R</span><span class="l">A</span><span class="l">N</span><span class="l">E</span><span class="l">L</span><span class="l">E</span><span class="l">S</span><i class="base"></i></span><span class="sr">Graneles</span></li><li class="servico" style="--i:2"><span class="servico__palavra" aria-hidden="true"><span class="l">E</span><span class="l">Q</span><span class="l">U</span><span class="l">I</span><span class="l">P</span><span class="l">O</span><span class="l">S</span><i class="base"></i></span><span class="sr">Equipos</span></li></ul>
+  </div>
+  <span class="sombra" aria-hidden="true"></span>
+</section>
+</div>
+    <div class="capitulo capitulo--equipos"><!-- COTAL: los equipos en venta, textuales del catálogo publicado (6 de 12), cada uno con su botón al WhatsApp de ventas -->
+<section class="equipos" id="equipos" aria-labelledby="equipos-titulo" data-cena>
+  <div class="equipos__conteudo" data-recua>
+    <div class="cabeca grao-p">
+      <p class="cabeca__num" aria-hidden="true"><span class="corte"><span>/05</span></span></p>
+      <h2 class="cabeca__rotulo" id="equipos-titulo"><span class="corte"><span>Equipos en venta</span></span></h2>
+      <p class="cabeca__lema"><span class="corte"><span>Camiones, remolques</span></span><span class="corte"><span>y semirremolques.</span></span></p>
+    </div>
+    <p class="equipos__texto grao-m" data-linhas>Datos, estado y precios según el catálogo publicado. Confirme precio, IVA, estado y disponibilidad con ventas.</p>
+    <ul class="equipos__lista"><li class="equipo" style="--i:0">
+  <img class="equipo__foto" src="./img/equipos/eq-scania-p400.webp" alt="Camión forestal Scania P400 blanco con remolque forestal" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Camión forestal</span><span>Año 2015</span></p>
+    <h3 class="equipo__nome">Scania P400 6x4</h3>
+    <ul class="equipo__specs"><li>Incluye remolque Machile 2015, estándar Arauco</li><li>Mantenciones al día, contrato full mantención Scania</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$46.500.000</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Cami%C3%B3n%20forestal%20Scania%20P400%206x4%2C%20a%C3%B1o%202015%20(%2446.500.000).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Scania P400 6x4</span></a>
+  </div>
+</li>
+<li class="equipo" style="--i:1">
+  <img class="equipo__foto" src="./img/equipos/eq-mb-3336-grua.webp" alt="Camión grúa forestal Mercedes-Benz con grúa Rotobec" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Camión grúa forestal</span><span>Camión 2008, grúa 2019</span></p>
+    <h3 class="equipo__nome">Mercedes-Benz 3336 con grúa Rotobec Elite 910</h3>
+    <ul class="equipo__specs"><li>Incluye remolque forestal Machile</li><li>Mantenciones al día</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$56.000.000 + IVA</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Cami%C3%B3n%20gr%C3%BAa%20forestal%20Mercedes-Benz%203336%20con%20gr%C3%BAa%20Rotobec%20Elite%20910%2C%20cami%C3%B3n%202008%2C%20gr%C3%BAa%202019%20(%2456.000.000%20%2B%20IVA).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Mercedes-Benz 3336 con grúa Rotobec Elite 910</span></a>
+  </div>
+</li>
+<li class="equipo" style="--i:2">
+  <img class="equipo__foto" src="./img/equipos/eq-freightliner-m2.webp" alt="Tractocamión Freightliner M2 blanco con logo COTAL" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Tractocamión</span><span>Año 2012</span></p>
+    <h3 class="equipo__nome">Freightliner M2 112 6x4</h3>
+    <ul class="equipo__specs"><li>Incluye kit hidráulico</li><li>Mantenciones al día</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$23.500.000</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Tractocami%C3%B3n%20Freightliner%20M2%20112%206x4%2C%20a%C3%B1o%202012%20(%2423.500.000).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Freightliner M2 112 6x4</span></a>
+  </div>
+</li>
+<li class="equipo" style="--i:3">
+  <img class="equipo__foto" src="./img/equipos/eq-mb-axor.webp" alt="Tractocamión Mercedes-Benz Axor blanco" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Tractocamión</span><span>Año 2012</span></p>
+    <h3 class="equipo__nome">Mercedes-Benz Axor 1935 6x2</h3>
+    <ul class="equipo__specs"><li>Incluye kit hidráulico</li><li>Mantenciones al día</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$25.500.000</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Tractocami%C3%B3n%20Mercedes-Benz%20Axor%201935%206x2%2C%20a%C3%B1o%202012%20(%2425.500.000).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Mercedes-Benz Axor 1935 6x2</span></a>
+  </div>
+</li>
+<li class="equipo" style="--i:4">
+  <img class="equipo__foto" src="./img/equipos/eq-tremac.webp" alt="Semirremolques forestales Tremac de color naranjo" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Semirremolque forestal</span><span>Año 2022</span></p>
+    <h3 class="equipo__nome">Tremac, 11,7 m, ejes 1+1</h3>
+    <ul class="equipo__specs"><li>Suspensión neumática y sistema EBS</li><li>Ultraliviano, seminuevo con poco uso</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$28.000.000 + IVA</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Semirremolque%20forestal%20Tremac%2C%2011%2C7%20m%2C%20ejes%201%2B1%2C%20a%C3%B1o%202022%20(%2428.000.000%20%2B%20IVA).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Tremac, 11,7 m, ejes 1+1</span></a>
+  </div>
+</li>
+<li class="equipo" style="--i:5">
+  <img class="equipo__foto" src="./img/equipos/eq-batea-epysa.webp" alt="Semirremolque granelero tipo batea Epysa" width="960" height="600" loading="lazy" decoding="async" draggable="false">
+  <div class="equipo__corpo grao-p">
+    <p class="equipo__tipo"><span>Semirremolque granelero</span><span>Año 2015</span></p>
+    <h3 class="equipo__nome">Batea Epysa 40 m³, ejes 2+1</h3>
+    <ul class="equipo__specs"><li>Incluye sistema de autoencarpe</li></ul>
+    <p class="equipo__preco"><span>Precio de catálogo</span><b>$20.000.000 + IVA</b></p>
+    <a class="equipo__cta" href="https://wa.me/56942303704?text=Hola%2C%20me%20interesa%20este%20equipo%20del%20cat%C3%A1logo%20de%20COTAL%3A%20Semirremolque%20granelero%20Batea%20Epysa%2040%20m%C2%B3%2C%20ejes%202%2B1%2C%20a%C3%B1o%202015%20(%2420.000.000%20%2B%20IVA).%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Cotizar este equipo<span class="sr">: Batea Epysa 40 m³, ejes 2+1</span></a>
+  </div>
+</li></ul>
+    <p class="equipos__mais grao-p">Esta selección muestra 6 de los 12 equipos del catálogo. <a href="https://cotal.cl/catalogo.pdf" target="_blank" rel="noopener">Ver catálogo completo (PDF)</a>. Ventas: <a href="https://wa.me/56942303704" target="_blank" rel="noopener">+56 9 4230 3704</a>, también por WhatsApp.</p>
+  </div>
+  <span class="sombra" aria-hidden="true"></span>
+</section>
+</div>
+  </main>
+  <footer class="rodape" data-rolagem="fim">
+  <section class="contato" id="contato" aria-labelledby="contato-titulo">
+    <div class="cabeca grao-p">
+      <p class="cabeca__num" aria-hidden="true"><span class="corte"><span>/06</span></span></p>
+      <h2 class="cabeca__rotulo" id="contato-titulo"><span class="corte"><span>Contacto</span></span></h2>
+      <p class="cabeca__lema" aria-hidden="true"><span class="corte"><span>COTAL</span></span></p>
+    </div>
+    <p class="contato__pergunta grao-m"><span class="corte"><span>Indique el origen, el destino</span></span><span class="corte"><span>y el material a transportar.</span></span></p>
+    <form class="cotiza" id="form-cotizar" novalidate>
+      <div class="cotiza__campo"><label for="f-origen">Origen</label><input id="f-origen" name="origen" type="text" autocomplete="off" placeholder="Comuna o predio" required></div>
+      <div class="cotiza__campo"><label for="f-destino">Destino</label><input id="f-destino" name="destino" type="text" autocomplete="off" placeholder="Planta, puerto o comuna" required></div>
+      <fieldset class="cotiza__campo cotiza__campo--todo"><legend>Tipo de carga</legend>
+        <div class="cotiza__opcoes">
+          <input type="radio" name="carga" id="c-forestal" value="Forestal" checked><label for="c-forestal">Forestal</label>
+          <input type="radio" name="carga" id="c-granel" value="Granel"><label for="c-granel">Granel</label>
+          <input type="radio" name="carga" id="c-otra" value="Otra"><label for="c-otra">Otra</label>
+        </div>
+      </fieldset>
+      <div class="cotiza__campo"><label for="f-volumen">Volumen o peso (m³, kg o t)</label><input id="f-volumen" name="volumen" type="text" autocomplete="off" placeholder="Aproximado"></div>
+      <div class="cotiza__campo"><label for="f-fecha">Fecha estimada de retiro</label><input id="f-fecha" name="fecha" type="date"></div>
+      <div class="cotiza__campo cotiza__campo--todo"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" type="text" autocomplete="organization"></div>
+      <div class="cotiza__campo"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
+      <div class="cotiza__campo"><label for="f-contacto">Teléfono o correo</label><input id="f-contacto" name="contacto" type="text" autocomplete="email" required></div>
+      <fieldset class="cotiza__campo cotiza__campo--todo"><legend>Enviar por</legend>
+        <div class="cotiza__opcoes cotiza__opcoes--2">
+          <input type="radio" name="via" id="v-wa" value="whatsapp" checked><label for="v-wa">WhatsApp</label>
+          <input type="radio" name="via" id="v-mail" value="correo"><label for="v-mail">Correo</label>
+        </div>
+      </fieldset>
+      <button class="cotiza__envia" type="submit">Preparar solicitud</button>
+      <p class="cotiza__ajuda" id="form-ayuda" aria-live="polite"></p>
+      <p class="cotiza__nota">Se abre WhatsApp o su correo con el mensaje listo y usted lo envía. Por WhatsApp le escribe al número de ventas, +56 9 4230 3704; por correo, a contacto@cotal.cl.</p>
+    </form>
+    <dl class="contato__dados grao-p">
+      <div><dt>Dirección</dt><dd><a href="https://www.google.com/maps/place/COTAL+(Compa%C3%B1ia+de+Transporte+Alcones)/@-36.868822,-73.140199,497m/data=!3m2!1e3!4b1!4m2!3m1!1s0x9669c974ad7272e9:0x38a13db2f26e50fc?hl=es-CL" target="_blank" rel="noopener">Calle Uno Norte 316, Camino a Coronel km 10, San Pedro de la Paz</a></dd></div>
+      <div><dt>Apertura</dt><dd>Lunes a viernes, 8:00</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+56412740330">+56 41 274 0330</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:contacto@cotal.cl">contacto@cotal.cl</a></dd></div>
+    </dl>
+  </section>
+  <nav class="rodape__mapa grao-p" aria-label="Pie de página">
+    <a class="rodape__simbolo" href="#inicio" aria-label="COTAL, volver al inicio"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" fill="currentColor"><path d="M8 0H56V25H0V8Z"/><path fill-rule="evenodd" d="M0 30H56V56H0Z M28 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z M40 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/></svg>
+</a>
+    <ul class="rodape__pagina"><li><a href="#inicio"><span class="corte"><span>Inicio</span></span></a></li><li><a href="#agencia"><span class="corte"><span>La empresa</span></span></a></li><li><a href="#operacoes"><span class="corte"><span>Operaciones</span></span></a></li><li><a href="#servicos"><span class="corte"><span>Servicios</span></span></a></li><li><a href="#equipos"><span class="corte"><span>Equipos en venta</span></span></a></li><li><a href="#contato"><span class="corte"><span>Cotizar</span></span></a></li></ul>
+    <ul class="rodape__redes"><li><a href="https://trac.cotal.cl/tracking" target="_blank" rel="noopener"><span class="corte"><span>Seguimiento TRAC</span></span></a></li><li><a href="https://wa.me/56942303704" target="_blank" rel="noopener"><span class="corte"><span>WhatsApp ventas</span></span></a></li><li><a href="https://www.google.com/maps/place/COTAL+(Compa%C3%B1ia+de+Transporte+Alcones)/@-36.868822,-73.140199,497m/data=!3m2!1e3!4b1!4m2!3m1!1s0x9669c974ad7272e9:0x38a13db2f26e50fc?hl=es-CL" target="_blank" rel="noopener"><span class="corte"><span>Google Maps</span></span></a></li></ul>
+  </nav>
+  <div class="rodape__palavra" aria-hidden="true">
+    <canvas class="rodape__gl"></canvas>
+    <p class="rodape__palavra-txt grao-g"><span class="l">C</span><span class="l">O</span><span class="l">T</span><span class="l">A</span><span class="l">L</span><i class="base"></i></p>
+  </div>
+  <div class="rodape__pe grao-p">
+    <p><span class="corte"><span>Cía. de Transportes Alcones Ltda.</span></span></p>
+    <p><span class="corte"><span>San Pedro de la Paz · Biobío</span></span></p>
+    <p><span class="corte"><span>© 2026 COTAL</span></span></p>
+    <a href="#inicio"><span class="corte"><span>Volver arriba</span></span></a>
+    <p class="rodape__nota"><span class="corte"><span>Fotos de camiones: video y catálogo de COTAL. Las vistas del bosque y de la cabina son ilustrativas.</span></span></p>
+  </div>
+</footer>
+
+  <!-- la película de la operación: la pantalla del cockpit abre una secuencia de las fotos de las operaciones a pantalla completa -->
+<dialog class="filme" aria-label="Película de la operación">
+  <div class="filme__palco" aria-hidden="true"></div>
+  <p class="filme__nome grao-g" aria-live="polite"></p>
+  <div class="filme__barra grao-p">
+    <p class="filme__rotulo"><span class="corte"><span>Seguimiento en línea</span></span><span class="corte"><span>TRAC · web y app Android</span></span></p>
+    <button class="filme__voltar" type="button">Volver al sitio</button>
+    <div class="filme__acoes">
+      <button class="filme__pausa" type="button">Pausar</button>
+      <button class="filme__cheia" type="button">Pantalla completa</button>
+    </div>
+    <span class="filme__tempo" aria-hidden="true">00:00</span>
+    <span class="filme__trilha" aria-hidden="true"><i></i></span>
+    <span class="filme__total" aria-hidden="true">00:00</span>
+  </div>
+</dialog>
+
+</body>
+</html>
